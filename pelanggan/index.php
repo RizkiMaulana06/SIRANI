@@ -190,9 +190,9 @@ if (!empty($dataProfil) && !empty($dataProfil[0]['foto_profil'])) {
                   Profil Saya
                 </a>
                 <a href="../auth/logout.php" class="btn btn-outline-danger float-end">
-    <i class="bi bi-box-arrow-right me-1"></i>
-    Logout
-</a>
+                  <i class="bi bi-box-arrow-right me-1"></i>
+                  Logout
+                </a>
               </li>
               <!--end::Menu Footer-->
             </ul>
