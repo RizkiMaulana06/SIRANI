@@ -309,7 +309,7 @@ $dataTerbaru = $db->sql("
 
                     <br><br>
 
-                    Melalui halaman admin, pengguna dapat mengelola
+                    Melalui halaman pengurus, pengguna dapat mengelola
                     data barang, kategori, pengguna, penyewaan,
                     dan pengumuman sesuai hak aksesnya.
                 </div>
