@@ -1,0 +1,157 @@
+
+/* ========================================
+   TEMA SIRANI - FRESH HERITAGE
+   Khusus warna, tata letak mengikuti AdminLTE
+======================================== */
+
+/* Latar belakang */
+.app-wrapper,
+.app-main,
+.app-content {
+    background-color: #F8F7F2 !important;
+}
+
+/* Sidebar hijau zamrud */
+.app-sidebar {
+    background-color: #174D3A !important;
+}
+
+/* Menu sidebar */
+.app-sidebar .nav-link {
+    color: #F5F5EA !important;
+}
+
+.app-sidebar .nav-link:hover {
+    background-color: #286849 !important;
+}
+
+.app-sidebar .nav-link.active {
+    background-color: #D49A32 !important;
+    color: #26372B !important;
+}
+
+/* Kartu statistik */
+.small-box.text-bg-primary,
+.small-box.bg-primary {
+    background: #174D3A !important;
+    color: white !important;
+}
+
+.small-box.text-bg-success,
+.small-box.bg-success {
+    background: #43865A !important;
+    color: white !important;
+}
+
+.small-box.text-bg-warning,
+.small-box.bg-warning {
+    background: #D49A32 !important;
+    color: white !important;
+}
+
+.small-box.text-bg-danger,
+.small-box.bg-danger {
+    background: #B85C46 !important;
+    color: white !important;
+}
+
+.small-box.text-bg-secondary,
+.small-box.bg-secondary {
+    background: #367B83 !important;
+    color: white !important;
+}
+
+/* Ikon kartu statistik */
+.small-box .small-box-icon {
+    color: rgba(255,255,255,0.25) !important;
+}
+
+/* Header kartu */
+.card-header {
+    background-color: #F0EBDD !important;
+    color: #174D3A !important;
+}
+
+/* Tabel */
+.table thead th {
+    background-color: #174D3A !important;
+    color: white !important;
+}
+
+/* Tombol utama */
+.btn-primary {
+    background-color: #174D3A !important;
+    border-color: #174D3A !important;
+    color: white !important;
+}
+
+.btn-primary:hover {
+    background-color: #286849 !important;
+    border-color: #286849 !important;
+}
+
+/* Tombol aksen emas */
+.btn-warning {
+    background-color: #D49A32 !important;
+    border-color: #D49A32 !important;
+    color: white !important;
+}
+
+/* Navbar */
+.app-header {
+    background-color: #FFFFFF !important;
+    border-bottom: 1px solid #E7E2D5 !important;
+}
+
+/* Kartu dan panel */
+.card {
+    background-color: #FFFFFF !important;
+    border: 1px solid #E7E2D5 !important;
+}
+
+/* Judul halaman pelanggan */
+.app-content-header h1 {
+    color: #174D3A;
+    font-weight: 600;
+}
+
+/* Kartu informasi pelanggan */
+.pelanggan-card {
+    background: #FFFFFF;
+    border: 1px solid #E7E2D5;
+    box-shadow: 0 3px 10px rgba(23, 77, 58, 0.06);
+}
+
+/* Tombol sewa */
+.btn-sewa {
+    background-color: #174D3A;
+    color: #FFFFFF;
+    border: none;
+}
+
+.btn-sewa:hover {
+    background-color: #286849;
+    color: #FFFFFF;
+}
+
+/* Label status penyewaan */
+.status-menunggu {
+    background-color: #D49A32;
+    color: #FFFFFF;
+}
+
+.status-disetujui {
+    background-color: #43865A;
+    color: #FFFFFF;
+}
+
+.status-ditolak {
+    background-color: #B85C46;
+    color: #FFFFFF;
+}
+
+/* Warna tulisan SIRANI pada sidebar */
+.app-sidebar .brand-link .brand-text {
+    color: #FFFFFF !important;
+    font-weight: 600;
+}
