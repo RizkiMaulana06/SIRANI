@@ -159,10 +159,6 @@ if (isset($_POST['clogin'])) {
           <!--begin::Row-->
           <div class="row">
             <div class="col-8">
-              <div class="form-check">
-                <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault" />
-                <label class="form-check-label" for="flexCheckDefault"> Ingat saya</label>
-              </div>
             </div>
             <!-- /.col -->
             <div class="col-4">
