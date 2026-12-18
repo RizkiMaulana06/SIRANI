@@ -23,7 +23,7 @@ $db = new Database();
 
 // Mengambil data dari form
 $id = (int)($_POST['id'] ?? 0);
-$kondisi = $_POST['kondisiF_pengembalian'] ?? '';
+$kondisi = $_POST['kondisi_pengembalian'] ?? '';
 $catatan = trim($_POST['catatan_pengembalian'] ?? '');
 
 // Memeriksa kelengkapan data
